@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.5.0](https://github.com/gengjiawen/os-init/compare/v2.4.0...v2.5.0) (2026-12-09)
+
+
+### Features
+
+* restrict Clash sniffer to TLS and HTTP ports ([#61](https://github.com/gengjiawen/os-init/issues/61)) ([1b0a943](https://github.com/gengjiawen/os-init/commit/1b0a943a88b21aaf10eb60a34049e2807f734c27))
+
 ## [2.4.0](https://github.com/gengjiawen/os-init/compare/v2.3.0...v2.4.0) (2026-11-27)
 
 
