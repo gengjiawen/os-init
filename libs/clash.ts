@@ -24,7 +24,9 @@ sniffer:
   enable: true
   sniff:
     TLS:
+      ports: [ 443, 8443 ]
     HTTP:
+      ports: [ 80, 8080-8880 ]
 tun:
   enable: true
   stack: system
